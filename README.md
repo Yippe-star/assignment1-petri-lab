@@ -9,9 +9,9 @@ This program simulates a digital petri dish colony using two main classes: `Micr
     java -cp out PetriTests
 
 ## 3. Screenshots
-![Main start](docs/screenshots/main-start.png)
-![Main end](docs/screenshots/main-end.png)
-![Tests](docs/screenshots/tests.png)
+![Main start](docs/screenshots/main-start.jpg)
+![Main end](docs/screenshots/main-end.jpg)
+![Tests](docs/screenshots/tests.jpg)
 
 ## 4. Questions
 **Why is there no setter for species, energy and generation?**
