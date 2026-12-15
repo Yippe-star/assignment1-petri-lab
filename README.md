@@ -9,10 +9,7 @@ This program simulates a digital petri dish colony using two main classes: `Micr
     java -cp out PetriTests
 
 ## 3. Screenshots
-![Main start](docs/screenshots/main-start.jpg)
-![Main end](docs/screenshots/main-end.jpg)
-![Tests](docs/screenshots/tests.jpg)
-
+in docs\screenshots
 ## 4. Questions
 **Why is there no setter for species, energy and generation?**
 * **Species:** `species` is marked `final` because an organism's biological species is permanent and cannot change during its lifetime.
