@@ -49,6 +49,31 @@ public class Microbe {
         this.name = name;
         return true;
     }
+    public boolean eat(int food) {
+        if (!alive || food <= 0) {
+            return false;
+        }
+        if (food >= 100 - energy) {
+            energy = 100;
+        } else {
+            energy += food;
+        }
+        return true;
+    }
+    public void live() {
+        if (!alive) {
+            return;              // void methods can return with no value
+        }
+        energy -= metabolism();
+        if (energy <= 0) {
+            energy = 0;
+            alive = false;
+        }
+    }
+
+    public boolean canDivide() {
+        return alive && energy >= 80;
+    }
 
 
     public int metabolism() {
