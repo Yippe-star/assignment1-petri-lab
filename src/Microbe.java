@@ -62,7 +62,7 @@ public class Microbe {
     }
     public void live() {
         if (!alive) {
-            return;              // void methods can return with no value
+            return;             
         }
         energy -= metabolism();
         if (energy <= 0) {
