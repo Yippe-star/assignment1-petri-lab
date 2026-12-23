@@ -26,11 +26,11 @@ public class PetriDish {
     public int getTickNumber() {return tickNumber; }
 
     public boolean add(Microbe m) {
-        if (m == null || count == slots.length) {   // nothing to add, or the dish is full
+        if (m == null || count == slots.length) {   
             return false;
         }
-        slots[count] = m;   // put it in the first empty box
-        count++;            // one more microbe
+        slots[count] = m;   
+        count++;            
         return true;
     }
     public Microbe get(int index){
